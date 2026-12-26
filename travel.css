@@ -1,0 +1,45 @@
+/* Travel page: large text, strong contrast, one blue */
+:root { --text:#1b2a36; --soft:#43525e; --blue:#12558f; --navy:#0e3656; --bg:#f3f7fa; }
+html { scroll-behavior:smooth; }
+body { color:var(--text); font-family:"Segoe UI",Arial,sans-serif; font-size:1.0625rem; line-height:1.7; }
+.title { color:var(--text); }
+.section { padding:4rem 1.25rem; scroll-margin-top:1rem; }
+a { color:var(--blue); }
+
+/* Menu */
+.navbar-brand .brand { font-weight:800; font-size:1.4rem; }
+.navbar-menu.is-active .navbar-item { color:var(--text); font-weight:600; }
+
+/* Top photo */
+.travel-hero { min-height:460px; display:flex; align-items:center; padding:3rem 1.25rem; color:#fff;
+  background:linear-gradient(rgba(8,28,45,.6),rgba(8,28,45,.6)),
+  url("https://commons.wikimedia.org/wiki/Special:FilePath/SidiBou%20port.jpg?width=1600") center/cover, var(--navy); }
+.travel-hero .title, .travel-hero .subtitle { color:#fff; }
+.travel-hero .subtitle { max-width:34rem; }
+
+.button.is-primary { background:var(--blue); color:#fff; font-weight:700; }
+.eyebrow { display:none; }
+
+/* Destinations */
+.intro, .tips { background:var(--bg); }
+.fact { border-left:4px solid var(--blue); padding-left:1rem; }
+.destination-card { height:100%; box-shadow:none; border:1px solid #d5e0e8; border-radius:10px; overflow:hidden; }
+.destination-image img { width:100%; height:230px; object-fit:cover; }
+.region-label { color:var(--blue); font-size:.9rem; font-weight:600; }
+.destination-card .title { margin:.2rem 0 .6rem; }
+.destination-card p { color:var(--soft); }
+.credit { font-size:.85rem; display:inline-block; margin-top:.75rem; }
+
+/* Road trip */
+.dark { background:var(--navy); color:#fff; }
+.dark .title { color:#fff; }
+.route-list { padding-left:1.4rem; }
+.route-list li { padding:.6rem 0; border-bottom:1px solid #ffffff33; }
+.route-list small { display:block; color:#d5e6f2; font-size:.95rem; }
+
+/* Tips and form */
+.tip-card { background:#fff; padding:1.5rem; border-radius:10px; height:100%; }
+.booking-card { background:#fff; color:var(--text); padding:1.75rem; border-radius:10px; }
+.booking-card .label { color:var(--text); }
+.form-note { font-size:.9rem; color:var(--soft); margin-top:.75rem; }
+.footer { padding:2rem 1.25rem; }
